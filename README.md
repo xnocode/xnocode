@@ -19,9 +19,7 @@ PHP        12 mins               ⣿⣿⣦⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀�
 
 <br/>
 
-### 🌱 My Garden
-
-> I maintain a personal website at **[gardenx.qzz.io](https://gardenx.qzz.io/)** where I write and publish my own notes, study logs, and thoughts, like a public personal diary.
+> I maintain a personal website at [xnocode.vercel.app](https://xnocode.vercel.app/) where I write and publish my own notes, study logs, and thoughts, like a public personal diary.
 
 ### 🌐 CP Profiles
 <p align="center">
